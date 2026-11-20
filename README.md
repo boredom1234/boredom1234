@@ -81,7 +81,7 @@ public:
 ## 🌟 Cool Repos
 ```
 ⭐️ 12 📦 howdoiusekeyboard/SechsMenu
-⭐️ 4  📦 boredom1234/esp_desk
+⭐️ 5  📦 boredom1234/esp_desk
 ⭐️ 2  📦 boredom1234/codebase-consolidator
 ⭐️ 2  📦 boredom1234/eco-guardian
 ⭐️ 1  📦 boredom1234/boredom1234.github.io
