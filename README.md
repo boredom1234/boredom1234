@@ -73,10 +73,10 @@ public:
 ## 🤹 Recent Activity
 ```
 ⬆️ Pushed undefined commit to boredom1234/scooty-nav
-⬆️ Pushed undefined commit to boredom1234/boredom1234
-⬆️ Pushed undefined commit to boredom1234/rusty-teams
 ⬆️ Pushed undefined commit to boredom1234/scooty-nav
-📦 Released "v1.1.0" in boredom1234/scooty-nav
+⬆️ Pushed undefined commit to boredom1234/scooty-nav
+📦 Released "v1.8.0 - Testing build" in boredom1234/der-jev
+📦 Released "v1.2.0" in boredom1234/scooty-nav
 ```
 ## 🌟 Cool Repos
 ```
