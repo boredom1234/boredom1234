@@ -72,11 +72,11 @@ public:
 
 ## 🤹 Recent Activity
 ```
+📦 Released "v1.9.1 - Testing build" in boredom1234/der-jev
+📦 Released "v1.9.0 - Testing build" in boredom1234/der-jev
 ⬆️ Pushed undefined commit to boredom1234/der-jev
 ⬆️ Pushed undefined commit to boredom1234/scooty-nav
 ⬆️ Pushed undefined commit to boredom1234/scooty-nav
-⬆️ Pushed undefined commit to boredom1234/scooty-nav
-📦 Released "v1.8.0 - Testing build" in boredom1234/der-jev
 ```
 ## 🌟 Cool Repos
 ```
